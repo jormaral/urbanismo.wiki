@@ -20,7 +20,7 @@ En esta sección se recopila el histórico de las entradas al blog de la comunid
 
 # Noticias Urbanismo en Red
 
-En esta sección se recopila el histórico de las entradas al blog de la comunidad Urbanismo en Red alojada en los espacios de CENATIC. La clasificación se realiza con carácter anual desde el año 2012:
+En esta sección se recopila el histórico de las Noticias de la comunidad Urbanismo en Red alojada en los espacios de CENATIC. La clasificación se realiza con carácter anual desde el año 2012:
 
 Noticias 2012
 
