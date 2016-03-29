@@ -1,0 +1,2 @@
+Las unidades son [[determinaciones]] que se utilizan como atributos de todas aquellas que vayan a ser aplicadas a las [[entidades]] que aporten un valor que requiera su definición.
+Se trata de [[determinaciones]] con carácter “unidad”, que definen la unidad de medida en la que se expresa la [[determinación]] de la que son atributos. Se pueden definir tanto en el [[Plan Base]] como en el [[planeamiento vigente]] o incluso en el [[planeamiento encargado]], aunque siempre es aconsejable buscar entre los dos primeros para evitar recargar el refundido con unidades repetidas.
