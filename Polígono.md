@@ -1,0 +1,1 @@
+Es uno de los tipos de geometrías que permite utilizar la base de datos de [[Urbanismo en Red]] para las [[entidades]] de planeamiento. Un ejemplo de su uso sería para referenciar las diferentes [[clases de suelo]] (urbano, urbanizable y no urbanizable), o las zonas de ordenanza.
