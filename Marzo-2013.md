@@ -1,0 +1,13 @@
+# Metodología y Modelo de datos
+
+El pasado febrero se subió a la Comunidad de Urbanismo en Red el documento de Metodología y Modelo de Datos. En él se explican de forma bastante clara los conceptos y procesos de los trabajos de sistematización, de cara a entender el formato de los instrumentos que ya se han ejecutado y a afianzar aún más las bases para los futuros trabajos.
+
+<!--more-->Hasta ahora, uno de los principales problemas del proyecto ha sido la dificultad de transmitir el modelo de datos a las Entidades Locales, bien por falta de implicación de las mismas, o bien por falta de una documentación que explicase en un lenguaje sencillo, “urbanístico”, alejado de los términos informáticos. Este documento que ahora se presenta, pretende ser una nueva aproximación a los códigos y conceptos empleados durante estos tres años, una vez que el poso de los trabajos realizados se ha asentado, mostrando unos resultados con muchas virtudes y no pocas posibilidades de mejorar.
+
+¿Son los resultados “urbanísticamente” mejorables? Sí, como casi todo, pero con todo y con eso sigue siendo una herramienta muy útil para técnicos y ciudadanos que ofrece de manera muy sencilla la información de todos los planes sistematizados, incluso con los planos originales georreferenciados, además de otras funcionalidades de consulta igual de interesantes.
+
+Urbanismo en Red es un proyecto muy ambicioso, que requiere de una metodología clara. Además, es preciso que los agentes implicados en el proyecto se acerquen con una mentalidad abierta a los conceptos más correosos del modelo informático, requisito indispensable para poder pulirlos y llevarlos a resultados aún mejores.
+
+Como se ha visto en los cursos de formación, todas las entidades locales tienen en mayor o menor medida una idea clara de cómo mejorarían las herramientas de Urbanismo en Red, pero muy pocas habrían llegado en este tiempo a profundizar en los conceptos de la sistematización, o en los procesos del flujo de trabajo de las herramientas.
+
+Tras la presentación del Editor FIP, y mediante la redacción de este documento, se ofrece a todos los agentes implicados una buena forma de adquirir los conocimientos sobre el Programa. Además a través de las herramientas de la Comunidad de Urbanismo en Red (noticias, foros, Wikimedia, blog, etc.), se podrá recibir el soporte y el asesoramiento de otros adjudicatarios, desarrolladores y administradores de la comunidad, para resolver todas las dudas que planteen la metodología y el modelo de datos.
