@@ -3,10 +3,15 @@ El Registro de Planeamiento Municipal (RPM), es un registro administrativo que c
 * Controla los trámites de cada uno de los planes, para cada trámite se recogerán los siguientes datos:
 
  `- Nombre`
+
  `- Tipo de trámite`
+
  `- Órgano`
+
  `- Sentido`
+
  `- Fecha`
+
  `- Documentos del acto administrativo`
 
 * Asigna a cada Plan su estado de vigencia en función de la dinámica del planeamiento definida por los mecanismos de operabilidad entre Planes, que se describirán más adelante.
