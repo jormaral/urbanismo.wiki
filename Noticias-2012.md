@@ -35,4 +35,36 @@ Puedes consultar el programa del seminario en la siguiente dirección:http://www
 
 # Noviembre
 
+### Urbanismo en Red 2.0 (I - Consola).
 
+Posted by: José Estévez
+Date: 2012-11-17 15:13
+
+La versión 2.0 de las aplicaciones de Urbanismo en Red, incorporará numerosas mejoras con respecto a la anterior versión 1.086.
+
+Estas mejoras provienen en gran medida de las propuestas realizadas por los técnicos municipales, así como de las primeras experiencias de uso obtenidas de las primeras convocatorias de sistematización de planeamiento conforme al Programa Urbanismo en Red, que se han realizado en diferentes puntos de la geografía española. 
+
+### UeR en la Mancomunidad Sierra de San Pedro (Cáceres).
+
+Posted by: José Estévez
+Date: 2012-11-17 15:13
+
+La Oficina de Gestión Urbanística de la Mancomunidad Sierra de San Pedro finalizó el pasado mes de octubre los trabajos de puesta en marcha del programa Urbanismo en Red.
+
+La sistematización llevada a cabo en el municipio de Carbajo, está accesible desde la Web de la mancomunidad (http://www.mancomunidadsierradesanpedro.com), y la idea es hacerla extensible en un futuro próximo al resto de los pueblos mancomunados.
+
+Puedes consultar la nota de prensa en el siguiente enlace:
+http://www.europapress.es/extremadura/noticia-web-mancomunidad-sierra-san-pedro-permite-ciudadanos-consultar-informacion-urbanistica-zona-20120923133110.html
+
+### Reseña de la UIMP sobre el Seminario de Cuenca.
+
+Posted by: José Estévez
+Date: 2012-11-17 15:13
+
+La Universidad Internacional Menéndez Pelayo de Cuenca celebró la semana pasada su VII Seminario sobre urbanismo, centrado sobre Infraestructuras de Datos Espaciales y cartografía para el urbanismo.
+
+Puedes consultar su nota de prensa en la siguiente dirección:
+
+http://www.uimp.es/blogs/prensa/2012/11/06/la-cartografia-y-el-urbanismo-en-red-protagonizaran-esta-semana-la-programacion-academica-de-la-sede-de-la-uimp-en-cuenca
+
+Enlace a otra reseña en el Día Digital:http://eldiadigital.es/not/68188/la_uimp_da_un_paso_mas_en_el_uso_de_tecnologia_en_la_gestion_urbanistica
