@@ -1,0 +1,1 @@
+Es el proceso previo a la [[sistematización]] por el que se da de alta un nuevo plan en el [[Registro de planeamiento]] ([[RPM]]). En este momento se genera el código que identificará el plan en todo el proceso hasta su [[consolidación]] en el registro.
