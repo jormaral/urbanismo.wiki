@@ -4,4 +4,10 @@ Bienvenidos a la “Wikimedia UeR”. Este apartado de la [Comunidad Urbanismo e
 # Blog Urbanismo en Red
 En esta sección se recopila el histórico de las entradas al blog de la comunidad Urbanismo en Red alojada en los espacios de CENATIC. La clasificación se realiza con carácter anual desde el año 2012:
 
-2012
+[[2012]]
+
+[[2013]]
+
+[[2014]]
+
+[[2015]]
