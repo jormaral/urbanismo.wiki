@@ -1,0 +1,11 @@
+Retomando la publicación anterior, hablaremos en ésta de las mejoras funcionales que presenta el Visor Urbanístico de la versión 2.0 con respecto a la anterior v.1.086.
+
+<!--more-->La nueva versión mantiene un cuidado aspecto estético, de forma que a simple vista no se aprecian apenas diferencias.
+
+El cambio principal en este sentido es el traslado de la obtención de la Ficha Urbanística a un botón en la barra superior, facilitando su localización por usuarios que no estén familiarizados con el uso. Desde este botón se podrá habilitar también la consulta de las fichas personalizadas que se generen mediante la consola para un plan determinado, o con la personalización de contenidos, dentro de los límites de la estructura de la ficha. También se ha habilitado un botón de “Registro”, desde el que se accede a los documentos originales de todos los planes sistematizados en el municipio.
+
+Otra mejora importante se encuentra en el motor de búsquedas, que incorpora tres botones de acción directa, zoom sobre el elemento buscado, generación de fichas urbanísticas y captura de imagen.
+
+El botón de consulta de la barra de herramientas mantiene las tres peticiones de las versiones anteriores, pero con cambios en su funcionamiento. La consulta de ENTIDADES ofrece el árbol de entidades consultadas, y una “Ficha de superficies”, que permite conocer las superficies de cada entidad que se encuentran en un dibujo poligonal que previamente debe haberse dibujado y seleccionado. La consulta de REGISTRO, ofrece los documentos originales de los planes consultados, es decir, cuyo ámbito de aplicación incluya el punto en el que se ha realizado la consulta. Por último la consulta de PLANOS permite cargar como capas del visor, los planos georreferenciados que afecten al punto consultado.
+
+En resumidas cuentas, la nueva versión aportará numerosas mejoras que facilitarán la obtención de la información urbanística por parte de los ciudadanos, lo que a la postre es la finalidad del Programa Urbanismo en Red.
