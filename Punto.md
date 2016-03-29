@@ -1,0 +1,1 @@
+Es uno de los tipos de geometrías que permite utilizar la Base de Datos de [[Urbanismo en Red]] para las [[entidades]] de planeamiento. Un ejemplo de su uso sería para referenciar los puntos de medición de las cotas, o de las [[rasantes]] en el planeamiento.
