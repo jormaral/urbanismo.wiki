@@ -1,0 +1,2 @@
+Son las relaciones entre planes que permiten a la [[Consola]] de Urbanismo en Red, y más concretamente al [[módulo de refundido]] generar un nuevo plan con el planeamiento vigente en cada municipio. 
+Las operaciones principalmente pueden dividirse en dos tipos, [[operaciones entre planes]], que se definen en la Consola de Planeamiento en el momento del [[encargo]] de planes, y operaciones entre elementos de los planes, [[operaciones entre entidades]] y [[operaciones entre determinaciones]], que se definen con el [[Editor FIP]] en el proceso de [[sistematización]].
