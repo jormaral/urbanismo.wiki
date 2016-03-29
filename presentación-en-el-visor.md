@@ -1,0 +1,1 @@
+Se trata de un módulo de la [[Consola de Planeamiento]], disponible desde la versión 2.0 de la aplicación, que permite a los técnicos municipales el acceso sin salir de la Consola a un visor que permite visualizar y consultar los planes de forma individual.
