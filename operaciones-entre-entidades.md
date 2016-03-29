@@ -1,0 +1,3 @@
+Son aquellas en las que interviene una “[[entidad]] operada” y cuál la “[[entidad]] operadora”, teniendo en cuenta además que si no se quiere que la “entidad operadora” aparezca en el [[refundido]], ésta deberá pertenecer a uno de los [[grupos de entidad]], operador (poligonal), operador (lineal) u operador (puntual). También debe tenerse en cuenta que las entidades poligonales no pueden operar con las lineales ni las puntuales y viceversa.
+
+Pueden dividirse en [[operaciones que afectan al contenido normativo]], [[operaciones que afectan al contenido gráfico]], y [[operaciones que afectan a contenido normativo y gráfico]].
