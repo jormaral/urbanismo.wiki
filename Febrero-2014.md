@@ -1,0 +1,25 @@
+# Procesos para la verificación de funcionamiento del Visor de Urbanismo en Red
+
+A través de esta publicación pretendemos dar unas pautas que permitan verificar el correcto funcionamiento del Visor y en caso de existir algún problema, poder identificarlo de acuerdo al comportamiento que muestre el sistema. Estas pautas están pensadas para que las pueda llevar a cabo un técnico responsable de sistemas de la entidad local, con conocimientos básicos de cómo están montadas y funcionan las herramientas de Urbanismo en Red, por lo que se utilizarán términos técnicos de los distintos servicios implantados.
+
+<!--more-->El proceso para poder verificar el correcto funcionamiento del Visor, pasa por la realización de un conjunto de comprobaciones. En primer lugar, y aunque resulte obvio dado que en más de una ocasión es el motivo de las incidencias, cuando el Visor no muestre nada hay que comprobar que disponemos de conexión a Internet, así como el estado de los servicios <em>haproxy</em>, <em>http</em> y <em>jboss</em>.
+
+Si el problema es que se carga la ventana principal pero no se muestra la capa base, habría que verificar que el servicio de mapas de la capa base está operativo, por ejemplo cambiando la capa base del PNOA al Catastro. Pudiera darse el caso que ambos servicios estuvieran caídos pero no es lo habitual.
+
+Otros casos que se han identificado es que se cargue la ventana con los logotipos pero no se muestren los controles de desplazamiento y zoom. En este caso habría que verificar que el fichero de capas que configura el visor (<em>capas_.xml</em>) está correctamente configurado para el municipio dado, puesto que el problema suele deberse a una parametrización incorrecta de este archivo.
+
+La segunda de las comprobaciones que se pueden realizar en el Visor de Urbanismo en Red se refiere al correcto funcionamiento de las capas de Urbanismo. Estas capas se sirven a través de Geoserver, por lo que el primer punto será comprobar que se encuentra levantado accediendo a la dirección <em>http://&lt;url_uer&gt;/geoserver</em>.
+
+Si el Geoserver está accesible a través de la Url, pero no se muestran las capas, el problemas puede venir por una desconexión con la Base de Datos de Urbanismo en Red, o por una configuración incorrecta del archivo de capas (<em>capas_&lt;idambito&gt;.xml</em>).
+
+El tercer punto de comprobación que se puede realizar desde el Visor de Urbanismo en Red es la realización de una consulta puntual desde la barra de herramientas. Tras esperar a que se carguen los tres “<em>Check in</em>” de cada consulta.
+
+Si al pedir el listado de “Entidades”, el visor devuelve un mensaje de “No hay entidades en esa zona” puede ser porque se ha consultado un punto fuera del ámbito de aplicación o porque exista una desconexión del visor de la Base de Datos. Si mostrándose el árbol de entidades solicitamos una ficha de superficies se debería mostrar en una nueva ventana. Si esto no ocurriese puede ser que el navegador esté configurado para bloquear ventanas emergentes (<em>pop-up’s</em>) en cuyo caso deberemos revisar la configuración del navegador. Si la ventana se muestra pero la ficha no se genera, puede ser un problema de configuración de la plantilla de la ficha, generalmente debido a la localización de los logotipos de la ficha.
+
+El listado de “Registro” debe mostrar un árbol con los documentos a los planes sistematizados que afectan sobre el punto consultado. Si éste árbol se muestra vacío, se debe verificar la conexión a la bbdd. Navegando por el árbol de registro se pueden descargar los documentos originales de cada plan. Si falla la descarga y la Base de Datos está activa, pudiera ser que el documento no esté en la ruta correspondiente.
+
+Por último en la consulta de “Planos” se debe abrir un árbol que nos permita acceder a la cartografía georreferenciada de cada uno de los planes que afectan a la consulta sobre el punto. Como en otras consultas, si se muestra un mensaje de “No hay entidades en esa zona”, habría que comprobar que se ha consultado un punto dentro del ámbito de aplicación y además verificar la conexión a la bbdd.
+
+Seleccionando un plano del árbol y pinchando sobre “Ver plano”, se debe mostrar como una capa más del visor tras un tiempo de carga adecuado que depende de diversos factores, como la conexión del internet. Si no se llegase a mostrar el plano, se deben verificar varios puntos concretos, como la existencia del plano georreferenciado en la ruta correspondiente, o el funcionamiento del Geoserver. En éste último caso se puede limpiar la caché de Geoserver y borrar todo el contenido del espacio de trabajo temporal “urbrtmp”.
+
+En sucesivas publicaciones mostraremos otras comprobaciones a tener en cuenta a la hora de monitorizar los servicios de Urbanismo en Red, y ampliaremos los casos más comunes a verificar en nuestras instalaciones.
