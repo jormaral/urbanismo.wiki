@@ -1,1 +1,1 @@
-Es la información del último refundido que se haya consolidado en el [[Registro de Planeamiento]] de Urbanismo en Red, y que viaja en la estructura del [http://es.wikipedia.org/wiki/Extensible_Markup_Language XML] del [[FIP1]] que descarga el equipo de sistematización desde el [[Entorno del Productor]]. Será necesario para sistematizar planes que realicen cambios sobre otros anteriores, puesto que permitirá definir las [[operaciones]] que realizará el nuevo plan en el proceso de [[refundido]].
+a
