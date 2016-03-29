@@ -19,3 +19,7 @@ En esta sección se recopila el histórico de las entradas al blog de la comunid
 
 
 # Noticias Urbanismo en Red
+
+En esta sección podrás encontrar las noticias generadas durante la vigencia de la comunidad Urbanismo en Red
+
+Noticias
