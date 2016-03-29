@@ -1,0 +1,1 @@
+Es uno de los tipos de geometrías que permite utilizar la Base de Datos de [[Urbanismo en Red]] para las [[entidades]] de planeamiento. Ejemplos de su uso serían para referenciar las infraestructuras de tipo lineal, como líneas de alta tensión o gasoductos, [[alineaciones]] o [[límites de edificación]] del planeamiento.
