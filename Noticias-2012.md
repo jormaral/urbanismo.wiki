@@ -33,4 +33,6 @@ Dentro de los talleres que se realizarán en el marco del seminario, habrá uno 
 
 Puedes consultar el programa del seminario en la siguiente dirección:http://www.uimp.es/uxxiconsultas/ficheros/3/17921cuatriptico.IDE.2012.pdf
 
+# Noviembre
+
 
