@@ -1,0 +1,1 @@
+También llamada “[[Ficha de Normas Generales]]”, recoge el listado de [[determinaciones]] del plan refundido publicado, que equivaldría al índice del documento de las normas urbanísticas de dicho plan.
