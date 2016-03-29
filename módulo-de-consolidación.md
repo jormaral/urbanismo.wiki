@@ -1,0 +1,1 @@
+Una vez validado el [[FIP2]] en el [[módulo de validación]] de la [[Consola de Planeamiento]], a través del módulo de consolidación se insertan todos los datos del plan en la base de datos de Urbanismo en Red, momento en el que se completa su incorporación en el [[Registro de Planeamiento]].
