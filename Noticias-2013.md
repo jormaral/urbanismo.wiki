@@ -95,3 +95,119 @@ Este documento recoge las pautas principales de trabajo que se deben seguir para
 Pese a que es un documento muy exigente, su contenido resulta esencial para todas aquellas personas que de una u otra forma tengan relación con el proyecto.
 
 El archivo en formato pdf, está disponible desde el apartado de “Documentos” de la Comunidad.
+
+### Marzo
+
+### Nueva versión del Editor FIP
+
+Posted by: José Estévez
+Date: 2013-03-04 14:03
+
+Está previsto que en los próximos días se suba una nueva versión del Editor FIP, en la que se habrán corregido algunos de los aspectos que se vieron en las jornadas de formación en el Ayuntamiento de Valladolid.
+
+Gracias a la colaboración mostrada por los asistentes al curso, se han recogido un gran número de sugerencias para valorar como posibles mejoras, la mayoría de ellas sobre aspectos relacionados con la usabilidad de la aplicación. 
+
+Una vez que se suban los archivos actualizados de la nueva versión, se realizará también una revisión de la documentación técnica para incorporar aquellos aspectos que afecten a las últimas actualizaciones.
+
+### Metodología y Modelo de Datos
+
+Posted by: José Estévez
+Date: 2013-03-11 09:52
+
+Nueva publicación en el Blog de Uer. Puedes acceder directamente desde el siguiente enlace.
+
+http://blogs.forja.cenatic.es/urbanismo/2013/03/metodologia-y-modelo-de-datos/#more-69
+
+### Nace la WikiMedia de UeR
+
+Posted by: José Estévez
+Date: 2013-03-15 10:39
+
+Desde esta semana ya está activa la “WikiMedia” de la Comunidad de Urbanismo en Red, que pretende ofrecer a todos los ciudadanos una herramienta rápida de consulta sobre las características del Programa Urbanismo en Red, sobre la sistematización, la DSPU, etc.
+
+Con el tiempo irá creciendo gracias a que se irán añadiendo nuevos conceptos y definiciones hasta conformar una auténtica enciclopedia online de Urbanismo en Red. Como en el resto de secciones, el trabajo de redacción de los conceptos pretende ser colaborativo, dado que el resto de usuarios de la comunidad pueden aportar sus conocimientos, sugerir nuevos conceptos para que se incluyan, o hacer comentarios sobre las entradas registradas. 
+
+Por tanto, os animamos nuevamente a mantener una actitud participativa tanto en esta como en otras secciones de la Comunidad, de forma que con el esfuerzo de todos consigamos dar nuevos impulsos al proyecto y plantear nuevos objetivos.
+
+# Abril
+
+### Correo de Soporte a Usuarios de UeR.
+
+Posted by: José Estévez
+Date: 2013-04-01 08:08
+
+De forma paralela a los canales de comunicación que presenta la Comunidad de Urbanismo en Red, existe un correo de Soporte al Usuario a través del cual los adjudicatarios del Programa pueden comunicar las incidencias de servicio que detecten.
+
+Este servicio de Soporte pretende ser una vía de asistencia para la resolución de algunos problemas que se pueden producir en el uso de las aplicaciones de Urbanismo en Red, como no visualizar las capas de planeamiento, fallos en la devolución de datos (registro y ficha urbanística), etc.
+
+Para el resto de los usuarios, es posible también solicitar información sobre el funcionamiento de las herramientas o las características del Programa.
+
+La dirección de correo electrónico para comunicarse con el Servicio de Soporte es:
+soporteurbanismoenred@red.es
+
+### Fichero de Intercambio de Planeamiento - FIP
+
+Posted by: José Estévez
+Date: 2013-04-05 14:01
+
+En la nueva entrada del Blog os animamos a conocer algo más del formato definido por la DSPU para los intercambios de información urbanística de UeR.
+
+Puedes consultar la publicación a través del siguiente enlace:
+http://blogs.forja.cenatic.es/urbanismo/2013/04/formato-de-intercambio-de-planeamiento-fip/
+
+### La Diputación de Albacete incorporará nuevos municipios.
+
+Posted by: José Estévez
+Date: 2013-04-16 08:05
+
+Como anunciábamos en un noticia anterior, la Diputación de Albacete ha firmado un convenio con seis nuevos municipios para la sistematización de su planeamiento y posterior incorporación a los servidores de Urbanismo en Red.
+
+Puedes ver la noticia completa, publicada en la Web de Radio Montealegre el pasado 15 de febrero, a través del siguiente enlace:
+
+http://www.radiomontealegre.es/2013/02/la-diputacion-firma-con-seis-ayuntamientos-la-implantacion-del-programa-urbanismo-en-red/
+
+### Actualización de Urbanismo en Red en Canarias
+
+Posted by: José Estévez
+Date: 2013-04-17 08:28
+
+El pasado 4 de abril se actualizó el servicio de planeamiento de UeR de IDE Canarias con nuevos instrumentos en la isla de La Palma. Este servicio Web, se sirve desde el visor de la IDE gracias a los acuerdos entre el Gobierno de Canarias con el Ministerio de Fomento y la Entidad Pública Empresarial Red.es.
+
+Puedes consultar la el listado completo de instrumentos publicado por la empresa GRAFCAN en su web, a través del siguiente enlace:
+
+http://www.grafcan.es/2013/04/actualizacion-del-servicio-programa-urbanismo-en-red-lp
+
+### Presentación de UeR para los municipios de Canarias
+
+Posted by: José Estévez
+Date: 2013-04-24 16:34
+
+El Gobierno de Canarias organiza las jornadas “Programa de Impulso al Urbanismo en Red, para los ayuntamientos de Canarias”. Estas presentaciones tienen como objetivo ofrecer una visión de las posibilidades que ofrecen las herramientas para la información urbanística de cada municipio incorporado al programa. 
+
+Puedes consultar la noticia completa, publicada por la empresa GRAFCAN en su web el pasado 16 de marzo, a través del siguiente enlace:
+
+http://www.grafcan.es/2012/03/presentacion-urbanismo-en-red-para-los-ayuntamientos-de-canarias
+
+# Mayo
+
+### Sigue creciendo la Wiki de UeR
+
+Posted by: José Estévez
+Date: 2013-05-07 08:07
+
+Desde que os anunciamos a través de este mismo medio el arranque de la Wiki de UeR, no ha parado de crecer y continuará haciéndolo. A día de hoy, dispone ya de más de 60 entradas.
+
+La Wikimedia de Urbanismo en Red es un trabajo en el que podéis participar incluyendo nuevos conceptos, aportando así vuestra experiencia en el Programa. Por ello, os animamos a que naveguéis por ella y generéis nuevas entradas, para que continúe creciendo y enriqueciéndose.
+
+### Municipios con UeR (I) – Diputación de Ciudad Real
+
+Posted by: José Estévez
+Date: 2013-05-12 07:28
+
+La Diputación de Ciudad Real ha participado en las dos convocatorias que se han realizado del Programa Urbanismo en Red.
+
+En el trabajo realizado hasta el momento se ha sistematizado el planeamiento de 19 municipios, con un total de 103 planes incorporados a los Registros de Planeamiento de cada Entidad Local.
+
+¿Quieres saber qué municipios han participado? Entra a través del siguiente enlace a la Web de la Diputación de Ciudad Real:
+
+http://www.dipucr.es/urbanismoEnRed
