@@ -224,3 +224,64 @@ En el trabajo realizado hasta el momento se ha sistematizado el planeamiento de 
 Para ver qué municipios se han integrado en el Registro de Planeamiento y poder acceder a sus visores, puedes entrar a través del siguiente enlace a la Web de la Diputación de Valladolid:
 
 http://www.diputaciondevalladolid.es/urbanismo/urbanismoenred.shtml
+
+### El flujo de trabajo de UeR
+
+Añadido por: José Estévez
+Fecha: 2013-05-27 10:17
+
+En la nueva publicación del Blog de Urbanismo en Red hacemos un análisis de las tareas que se realizan a lo largo de todo el proceso de sistematización, desde el encargo hasta la visualización del planeamiento a través del Visor Urbanístico.
+
+Puedes leer la publicación completa a través del siguiente enlace:
+
+http://blogs.forja.cenatic.es/urbanismo/2013/05/el-flujo-de-trabajo-de-urbanismo-en-red/
+
+# Junio
+
+### Municipios con UeR (III) – Principado de Asturias
+
+Añadido por: José Estévez
+Fecha: 2013-06-03 13:37
+
+El Gobierno del Principado de Asturias también ha participado a través del Consorcio Asturiano de Servicios Tecnológicos en las dos convocatorias de Urbanismo en Red.
+
+En el trabajo realizado hasta el momento se ha sistematizado el planeamiento de 29 municipios asturianos. Para ver cuáles son, y acceder a sus visores, puedes entrar a través del siguiente enlace a la Web del CAST:
+
+http://www.i-cast.es/web/cast/detalle-iniciativa/-/journal_content/56_INSTANCE_0nRt/62443/150866
+
+### Documentación original de planeamiento en UeR
+
+Añadido por: José Estévez
+Fecha: 2013-06-10 08:51
+
+En la última entrada del Blog de Urbanismo en Red explicamos una de las mejores funcionalidades que se integran en las Herramientas de Urbanismo en Red, que permite obtener la documentación original de cada plan sistematizado y ver los planos georreferenciados como capas del Visor.
+
+Puedes leer la publicación completa a través del siguiente enlace:
+
+http://blogs.forja.cenatic.es/urbanismo/2013/06/documentacion-original-de-planeamiento-en-uer/
+
+### Entrevista a Miguel Ángel Urbez
+
+Añadido por: José Estévez
+Fecha: 2013-06-21 14:15
+
+Esta semana rescatamos el artículo que se publicó en la página de Cenatic el pasado mes de enero, con la entrevista a Miguel Ángel Urbez, Subdirector adjunto de Servicios Públicos Electrónicos de red.es.
+
+En ella se hace un breve repaso de la trayectoria de Urbanismo en Red desde sus comienzos, así como un resumen de las actuaciones llevadas a cabo durante estos años dentro del marco del Programa.
+
+Puedes leer la publicación completa a través del siguiente enlace:
+
+http://goo.gl/lgwrp
+
+### Miranda de Ebro estrena el Visor 2.0
+
+Añadido por: José Estévez
+Fecha: 2013-06-21 14:15
+
+El Ayuntamiento de Miranda de Ebro dispone ya de la versión 2.0 de las herramientas de Urbanismo en Red. Los trabajos de migración y parametrización de la nueva versión desde la anteriormente implantada en el municipio han concluido, por lo que ya es accesible y consultable por técnicos y ciudadanos.
+
+La migración ha sido posible gracias a la firma de la prórroga para los protocolos de adhesión del Ayuntamiento con Red.es. A partir de ahora los ciudadanos que quieran consultar Urbanismo en Red en Mirada de Ebro dispondrán de la última versión de las herramientas, que, entre otras cosas, incluyen mejoras en la ficha urbanística, mejores posibilidades de búsqueda y la posibilidad de saber qué instrumentos se encuentran vigentes en un punto concreto.
+
+Si quieres consultar el Visor Urbanístico de Miranda de Ebro puedes hacerlo desde la página del Ayuntamiento o a través del siguiente enlace:
+
+http://urbanismo.mirandadeebro.es:8051/Visor/
