@@ -211,3 +211,16 @@ En el trabajo realizado hasta el momento se ha sistematizado el planeamiento de 
 ¿Quieres saber qué municipios han participado? Entra a través del siguiente enlace a la Web de la Diputación de Ciudad Real:
 
 http://www.dipucr.es/urbanismoEnRed
+
+### Municipios con UeR (II) – Diputación de Valladolid
+
+Añadido por: José Estévez
+Fecha: 2013-05-20 10:43
+
+La Diputación de Valladolid es otra entidad supramunicipal que también ha participado activamente en las dos convocatorias de Urbanismo en Red.
+
+En el trabajo realizado hasta el momento se ha sistematizado el planeamiento de 19 municipios, con un total de 231 planes incorporados a los Registros de Planeamiento de cada Entidad Local.
+
+Para ver qué municipios se han integrado en el Registro de Planeamiento y poder acceder a sus visores, puedes entrar a través del siguiente enlace a la Web de la Diputación de Valladolid:
+
+http://www.diputaciondevalladolid.es/urbanismo/urbanismoenred.shtml
