@@ -39,3 +39,59 @@ Puedes leer la nota de prensa completa, publicada en la Web municipal, el pasado
 
 http://www.lne.es/occidente/2012/11/30/informacion-urbanistica-canguesa-disposicion-web-municipal/1334473.html
 
+# Febrero
+
+### Editor FIP (I)
+
+Posted by: José Estévez
+Date: 2013-02-03 08:53
+
+En la nueva publicación del Blog de la Comunidad de Urbanismo en Red, retomamos la descripción de las aplicaciones, para comenzar a revisar el Editor FIP.
+
+Más información en:
+http://blogs.forja.cenatic.es/urbanismo/2013/01/editor-fip-i/#more-56
+
+### Editor FIP (II)
+
+Posted by: José Estévez
+Date: 2013-02-12 09:30
+
+Describimos las funcionalidades del Editor FIP en esta nueva publicación del Blog de la Comunidad de Urbanismo en Red.
+
+Más información en:
+http://blogs.forja.cenatic.es/urbanismo/2013/02/editor-fip-ii/
+
+### Nueva capacitación en el Ayuntamiento de Valladolid
+
+Posted by: José Estévez
+Date: 2013-02-18 10:44
+
+Durante los días 12, 13 y 14 de febrero ha tenido lugar una sesión de Capacitación para usuarios del Ayuntamiento de Valladolid. 
+
+El curso, centrado principalmente en el uso del Editor FIP y en la presentación de las nuevas funcionalidades de la versión 2 de Consola y Visor, ha sido de carácter eminentemente práctico, con talleres en los que los asistentes han podido, de forma individual, desarrollar las actividades del mismo. 
+
+Estas jornadas, organizadas por el Ayuntamiento de Valladolid y enmarcadas dentro del programa Urbanismo en Red, han contado con cerca de 30 asistentes que han participado activamente en el desarrollo de las mismas. 
+El temario del curso se ha dividido en los siguientes bloques repartidos a lo largo de los tres días:
+
+•	Introducción a UeR
+•	Conceptos teóricos de la sistematización
+•	Editor FIP – Taller práctico
+•	Ejercicios tutelados con el Editor FIP
+•	Consola 2.0
+•	Configuración de la Ficha Urbanística
+•	Visor 2.0
+•	Comunidad de UeR
+
+En el marco del programa de Urbanismo en Red, está previsto por parte de red.es la organización de nuevas jornadas de capacitación, actuaciones que se irán articulando en municipios a lo largo del territorio nacional.
+
+### Nuevo documento de metodología y modelo de datos.
+
+Posted by: José Estévez
+Date: 2013-02-25 10:04
+
+Red.es ha elaborado un nuevo documento en el que se recoge la metodología de trabajo y el modelo de datos utilizado para la sistematización en el marco del Programa.
+
+Este documento recoge las pautas principales de trabajo que se deben seguir para poder llevar a cabo una sistematización conforme a los requisitos del proyecto. Se trata de una actualización y revisión de los documentos existentes desde el inicio del programa, en la que se han detallado aspectos que no quedaban claros.
+Pese a que es un documento muy exigente, su contenido resulta esencial para todas aquellas personas que de una u otra forma tengan relación con el proyecto.
+
+El archivo en formato pdf, está disponible desde el apartado de “Documentos” de la Comunidad.
