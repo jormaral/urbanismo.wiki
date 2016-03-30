@@ -73,14 +73,14 @@ El curso, centrado principalmente en el uso del Editor FIP y en la presentación
 Estas jornadas, organizadas por el Ayuntamiento de Valladolid y enmarcadas dentro del programa Urbanismo en Red, han contado con cerca de 30 asistentes que han participado activamente en el desarrollo de las mismas. 
 El temario del curso se ha dividido en los siguientes bloques repartidos a lo largo de los tres días:
 
-•	Introducción a UeR
-•	Conceptos teóricos de la sistematización
-•	Editor FIP – Taller práctico
-•	Ejercicios tutelados con el Editor FIP
-•	Consola 2.0
-•	Configuración de la Ficha Urbanística
-•	Visor 2.0
-•	Comunidad de UeR
+* Introducción a UeR
+* Conceptos teóricos de la sistematización
+* Editor FIP – Taller práctico
+* Ejercicios tutelados con el Editor FIP
+* Consola 2.0
+* Configuración de la Ficha Urbanística
+* Visor 2.0
+* Comunidad de UeR
 
 En el marco del programa de Urbanismo en Red, está previsto por parte de red.es la organización de nuevas jornadas de capacitación, actuaciones que se irán articulando en municipios a lo largo del territorio nacional.
 
