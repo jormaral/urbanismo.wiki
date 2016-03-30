@@ -464,3 +464,129 @@ Puedes acceder a sus visores a través del siguiente enlace:
 http://www.dipualba.es/Main/URBR/Default.aspx?s=af
 
 # Octubre
+
+### Encuestas de la Comunidad de Urbanismo en Red
+
+Posted by: José Estévez
+Date: 2013-10-08 10:51
+
+La semana pasada se ha dado de alta una nueva encuesta en la Comunidad, para conocer las valoraciones y opiniones de adjudicatarios y usuarios de la versión 2.0 de la Consola de Urbanismo en Red.
+
+Se trata de una buena posibilidad de ofrecer una opinión sobre las mejoras presentadas y por qué no, plantear otras funcionalidades que podrían estudiarse para futuras versiones. Vuestras opiniones nos interesan.
+
+Podéis acceder a este y otros cuestionarios desde la sección “encuestas” de la Comunidad.
+
+### Jornada de capacitación en la Diputación de Albacete
+
+Posted by: José Estévez
+Date: 2013-10-14 12:15
+
+La Diputación de Albacete y la empresa Red.es han celebrado una jornada para usuarios de Urbanismo en Red, dirigida a los técnicos de los municipios que participan en el Programa, tanto de los doce municipios de la primera convocatoria, como los de los seis de la fase actual.
+En ella se ha podido ver el funcionamiento de la versión 2.0 de las herramientas, así como del Editor FIP.
+
+Puedes leer la reseña completa a través del siguiente enlace:
+
+http://www.dipualba.es/Main/noticia.aspx?id=2784
+
+### Municipios con UeR (VII) – Diputación de Ourense
+
+Posted by: José Estévez
+Date: 2013-10-21 13:27
+
+La Diputación de Ourense es otra entidad supramunicipal que participa de forma activa en el programa Urbanismo en Red.
+
+Durante los trabajos realizados hasta el momento se han sistematizado los instrumentos urbanísticos vigentes de 15 municipios: Allariz, Celanova, Sandiás, Verín, O Carballiño, Barco de Valdeorras, Xinzo de Limia, San Cibrao das Viñas, Pereiro de Aguiar, Avión, A Peroxa, Esgos, Melón, Toén, Nogueira de Ramuín, y Muiños.
+
+Puedes acceder a sus visores a través del siguiente enlace:
+
+http://dpouv2.depourense.es/index.php/es/2012-06-14-09-52-02
+
+### Agentes participantes en UeR y sus funciones (I)
+
+Posted by: Administración
+Date: 2013-10-30 08:15
+
+En la nueva publicación del Blog de la Comunidad comenzamos a repasar las distintas fases de trabajo en Urbanismo en Red desde la lógica de los agentes participantes en ellas.
+
+Puedes acceder a la publicación a través del siguiente enlace:
+
+http://blogs.forja.cenatic.es/urbanismo/2013/10/agentes-implicados-en-uer-y-sus-funciones-i/
+
+# Noviembre
+
+### Nueva actualización de UeR en Tenerife
+
+Posted by: Administración
+Date: 2013-11-12 09:51
+
+El pasado 4 de septiembre Cartográfica de Canarias S.A. anunciaba una nueva actualización de la información de Urbanismo en Red en la IDECanarias, gracias a la incorporación de la Aprobación Definitiva de Adaptación Básica al D.L. 1/2000 del Plan General de Ordenación de Tacoronte.
+
+Se puede acceder a la noticia completa a través del siguiente enlace:
+
+http://www.grafcan.es/2013/09/actualizacion-de-los-servicios-de-planeamiento-con-el-pgo-de-tacoronte
+
+### Municipios con UeR (VIII) – Ceuta
+
+Posted by: Administración
+Date: 2013-11-12 09:52
+
+La Ciudad Autónoma de Ceuta, a través de su Ayuntamiento es otra entidad que ha participado en anteriores convocatorias del programa Urbanismo en Red.
+
+Puedes acceder a su visor a través del siguiente enlace:
+
+http://urban.ceuta.es/Visor/
+
+### Agentes participantes en UeR y sus funciones (II)
+
+Posted by: Administración
+Date: 2013-11-18 09:13
+
+La nueva publicación en el Blog de Urbanismo en Red continúa desarrollando el flujo de trabajo de sistematización desde el punto de vista de los agentes participantes en cada proceso.
+
+Puedes leer la entrada completa a través del siguiente enlace:
+
+http://blogs.forja.cenatic.es/urbanismo/2013/11/agentes-implicados-en-uer-y-sus-funciones-ii/
+
+### Jornadas de capacitación en la Diputación de Valladolid
+
+Posted by: Administración
+Date: 2013-11-25 11:32
+
+La Diputación de Valladolid está realizando cursos de formación para los 19 ayuntamientos participantes en las dos convocatorias realizadas hasta el momento, así como los técnicos del Ayuntamiento de Valladolid, que han sido invitados por la Diputación.
+
+Dado el alto número de asistentes previsto inicialmente las jornadas se realizarán en dos sesiones de tres días en los que se revisarán los conceptos teóricos de la sistematización de planeamiento, el funcionamiento de la nueva versión del Editor FIP, y las funcionalidades de los módulos de la Consola y el Visor de Urbanismo en Red. Otro de los puntos importantes del curso es la presentación de la Comunidad de Urbanismo en Red como repositorio de la información, documentación y aplicaciones, así como un importante recurso de los usuarios para plantear sus dudas de cara a que otros usuarios o adjudicatarios del proyecto puedan resolverlas rápidamente. 
+
+# Diciembre
+
+### Liberada la nueva versión del Editor FIP
+
+Posted by: Administración
+Date: 2013-12-02 14:10
+
+Ya se encuentra disponible la nueva versión del Editor FIP de red.es, la versión 2.0 en la que se han introducido algunas mejoras y se han corregido algunos pequeños errores de funcionamiento detectados en la anterior versión.
+
+Esta versión del Editor FIP es la que se está mostrando en las jornadas de capacitación que se están llevando a cabo en todas las entidades locales, para dar a conocer la herramienta que permite cerrar el ciclo de producción de Urbanismo en Red.
+
+Ya está disponible la aplicación en la sección “Ficheros” de la Comunidad, el código fuente para desarrolladores en la sección “SCM”, y los manuales de instalación y usuarios en la sección “Documentos”.
+
+### Convenio marco entre Red.es y Gobierno de Canarias
+
+Posted by: Administración
+Date: 2013-12-11 09:10
+
+El pasado 5 de noviembre se publicó en el Boletín Oficial de Canarias el convenio de colaboración entre la entidad pública empresarial Red.es y la administración de la comunidad.
+
+En virtud de este convenio se llevarán a cabo diferentes acciones entre las que se encuentra la sistematización del planeamiento de los municipios de Canarias adheridos, la instalación del hardware y software necesario para el programa, o la capacitación a los técnicos en el uso de las herramientas de Urbanismo en Red.
+
+Puedes acceder al convenio completo que se encuentra publicado a través del siguiente enlace:
+
+http://www.gobcan.es/boc/2013/213/004.html
+
+### Superadas las 150 entradas de la MediaWiki
+
+Posted by: Administración
+Date: 2013-12-17 14:25
+
+La Wiki de Urbanismo en Red continúa creciendo con nuevas definiciones que van enlazándose, y dispone ya de más de 150 entradas.
+
+La MediaWiki de Urbanismo en Red es un trabajo en el que podéis participar incluyendo nuevos conceptos, aportando así vuestra experiencia en el Programa. Por ello, os animamos a que naveguéis por ella para consultar vuestras dudas y generéis nuevas entradas con vuestros conocimientos y experiencias, para que continúe creciendo y enriqueciéndose.
