@@ -33,3 +33,12 @@ En esta sección se recopila el histórico de las Noticias de la comunidad Urban
 [[Noticias 2014]]
 
 [[Noticias 2015]]
+
+
+# Encuestas Urbanismo en Red
+
+**Sobre la versión 2.0 de las herramientas de UeR**
+
+**Sobre las aplicaciones de Software libre**
+
+**Sobre el Programa Urbanismo en Red**
