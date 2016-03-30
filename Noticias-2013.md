@@ -393,3 +393,74 @@ Esta semana enlazamos una publicación antigua, pero que recoge perfectamente la
 
 Podéis acceder a la publicación a través del siguiente enlace:
 http://www.laciudadviva.org/blogs/?p=2734
+
+# Septiembre
+
+### LocalGIS 3 integrará UeR a través de un Gestor FIP
+
+Añadido por: José Estévez
+Fecha: 2013-09-04 12:26
+
+Os dejamos el enlace a la nueva publicación en el Blog de la Comunidad, donde explicamos cual es el objetivo del Gestor FIP que se incluye como un módulo más de LocalGIS 3.
+
+http://blogs.forja.cenatic.es/urbanismo/2013/08/localgis-3-integrara-los-datos-de-uer-a-traves-de-un-gestor-fip/
+
+### Municipios con UeR (V) – Diputación de Sevilla
+
+Añadido por: José Estévez
+Fecha: 2013-09-04 12:26
+
+La Diputación de Sevilla es otra entidad supramunicipal que participa de forma activa en el programa Urbanismo en Red.
+
+Durante los trabajos realizados hasta el momento se han sistematizado los instrumentos urbanísticos vigentes de 7 municipios: Aguadulce, Carrión de los Céspedes, Herrera, Olivares, Paradas, Real de la Jara y Tocina. 
+
+Puedes acceder a sus visores a través del siguiente enlace:
+http://3web.dipusevilla.es/urbanismoenred/
+
+### Nueva actualización de UeR en Gran Canaria
+
+Añadido por: José Estévez
+Fecha: 2013-09-12 10:48
+
+El pasado 20 de junio Cartográfica de Canarias S.A. anunciaba una nueva actualización de la información de Urbanismo en Red en la IDECanarias, gracias a la incorporación de diecinueve planes y normas de Espacios Naturales Protegidos de la isla de Gran Canaria.
+
+Puedes acceder a la noticia completa a través del siguiente enlace:
+
+http://www.grafcan.es/2013/06/actualizacion-del-servicio-programa-urbanismo-en-red-gran-canaria
+
+### Nueva actualización de UeR en Tenerife
+
+Añadido por: José Estévez
+Fecha: 2013-09-30 13:45
+
+El pasado 2 de agosto Cartográfica de Canarias S.A. anunciaba una nueva actualización de la información de Urbanismo en Red en la IDECanarias, gracias a la incorporación de incorporación de treinta planes y normas de Espacios Naturales Protegidos de la isla de Tenerife.
+
+Puedes acceder a la noticia completa a través del siguiente enlace:
+
+http://www.grafcan.es/2013/08/actualizacion-del-servicio-programa-urbanismo-en-red-tenerife
+
+### Urbanismo en Red 2.0 (III - Entorno del Productor)
+
+Añadido por: José Estévez
+Fecha: 2013-09-30 13:45
+
+En la nueva publicación del Blog de la Comunidad hacemos referencia a una parte importante de las herramientas Urbanismo en Red, el "Entorno del Productor". 
+
+Puedes acceder a la publicación a través del siguiente enlace:
+
+http://blogs.forja.cenatic.es/urbanismo/2013/09/urbanismo-en-red-2-0-iii-entorno-del-productor/
+
+### Municipios con UeR (VI) – Diputación de Albacete
+
+Añadido por: José Estévez
+Fecha: 2013-09-30 13:45
+
+La Diputación de Albacete es otra entidad supramunicipal que participa de forma activa en el programa Urbanismo en Red.
+
+Durante los trabajos realizados hasta el momento se han sistematizado los instrumentos urbanísticos vigentes de 12 municipios: Casas Ibáñez, Caudete, Chinchilla de Monte-Aragón, Elche de la Sierra, La Roda, Madrigueras, Munera, Pozo Cañada, Tarazona de la Mancha, Tobarra, Villamalea y Yeste. 
+
+Puedes acceder a sus visores a través del siguiente enlace:
+
+http://www.dipualba.es/Main/URBR/Default.aspx?s=af
+
+# Octubre
