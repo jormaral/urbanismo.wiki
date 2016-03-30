@@ -16,11 +16,11 @@ En esta sección se recopila el histórico de las entradas al blog de la comunid
 
 En esta sección se recopila el histórico de la documentación de la comunidad Urbanismo en Red alojada en los espacios de CENATIC. 
 
-### Consola v2.0 (actualizado 02/08/2013)
+#### [Consola v2.0](https://github.com/jormaral/urbanismo/releases/download/Consola/Consola_v2.0.zip) (actualizado 02/08/2013)
 
-### Documentación
+#### [Documentación](https://github.com/jormaral/urbanismo/releases/download/Documentacion/Documentacion.zip)
 
-### Editor FIP
+#### [Editor FIP](https://github.com/jormaral/urbanismo/releases/download/Editor_FIP/Editor_FIP.zip)
 
 # Noticias Urbanismo en Red
 
