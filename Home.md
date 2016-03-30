@@ -24,7 +24,7 @@ En esta sección se recopila el histórico de las Noticias de la comunidad Urban
 
 [[Noticias 2012]]
 
-Noticias 2013
+[[Noticias 2013]]
 
 Noticias 2014
 
