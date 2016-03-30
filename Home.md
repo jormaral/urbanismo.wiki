@@ -14,9 +14,13 @@ En esta sección se recopila el histórico de las entradas al blog de la comunid
 
 # Documentación Urbanismo en Red
 
+En esta sección se recopila el histórico de la documentación de la comunidad Urbanismo en Red alojada en los espacios de CENATIC. 
 
+### Consola v2.0 (actualizado 02/08/2013)
 
+### Documentación
 
+### Editor FIP
 
 # Noticias Urbanismo en Red
 
