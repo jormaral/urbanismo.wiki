@@ -285,3 +285,111 @@ La migración ha sido posible gracias a la firma de la prórroga para los protoc
 Si quieres consultar el Visor Urbanístico de Miranda de Ebro puedes hacerlo desde la página del Ayuntamiento o a través del siguiente enlace:
 
 http://urbanismo.mirandadeebro.es:8051/Visor/
+
+# Julio
+
+### Los Foros de UeR, una línea abierta para el debate
+
+Añadido por: José Estévez
+Fecha: 2013-07-04 11:27
+
+Dentro de la Comunidad de Urbanismo en Red existen foros abiertos, cuya finalidad principal es la apertura de una línea de comunicación y debate entre los agentes participantes del Programa, usuarios finales, desarrolladores y licitadores de los distintos Proyectos en curso.
+
+En las jornadas de capacitación que se han ido realizando hasta el momento, la implicación y participación de los asistentes ha sido notable, aportando ideas y opiniones muy valiosas para mejorar en el futuro las herramientas de Urbanismo en Red, Consola, Visor y Editor FIP, o explorar nuevas opciones de desarrollo.
+
+Puedes acceder a los foros de Urbanismo en Red desde la opción “Foros” del menú principal de la Comunidad.
+
+# Agosto
+
+### Presentación del Proyecto LouRED
+
+Añadido por: José Estévez
+Fecha: 2013-08-02 11:47
+
+El pasado 27 de junio tuvo lugar una presentación para las entidades participantes en el Proyecto LouRED junto con Red.es, en la que se mostró el funcionamiento del nuevo Módulo de Urbanismo – Gestor FIP que formará parte de AL LocalGIS3.
+
+Este módulo se ha diseñado por COTESA para posibilitar la migración de los datos del último refundido almacenado en la Consola de Urbanismo en Red, hasta una Base de Datos de AL LocalGIS, permitiendo su consulta y utilización con todas las herramientas y ventajas gráficas de un GIS.
+
+Puedes consultar el documento explicativo del nuevo módulo a través del siguiente enlace:
+
+http://goo.gl/JJoeK
+
+### Superadas las 100 entradas de Wikimedia
+
+Añadido por: José Estévez
+Fecha: 2013-08-02 11:47
+
+La Wiki de Urbanismo en Red continúa creciendo con nuevas definiciones que van enlazándose, y dispone ya de más de 100 entradas.
+
+La Wikimedia de Urbanismo en Red es un trabajo en el que podéis participar incluyendo nuevos conceptos, aportando así vuestra experiencia en el Programa. Por ello, os animamos a que naveguéis por ella para consultar vuestras dudas y generéis nuevas entradas con vuestros conocimientos y experiencias, para que continúe creciendo y enriqueciéndose.
+
+### Actualización de documentación y archivos
+
+Añadido por: José Estévez
+Fecha: 2013-08-02 11:47
+
+En los próximos días se llevará a cabo una actualización de los contenidos de la Comunidad de Urbanismo en Red. Concretamente la documentación de la Versión 2.0 de las herramientas y el código fuente almacenado en el SCM.
+
+Esta actualización corresponde a la revisión de las incidencias detectadas en la Consola. Como siempre, animamos a la utilización de los canales de comunicación a disposición de todos los usuarios a través de la Comunidad de Urbanismo en Red para trasmitir todo tipo de dudas o consultas respecto a esta actualización o a cualquier otro tema relacionado con el Proyecto.
+
+### Sistema de Información Urbana - SIU
+
+Añadido por: José Estévez
+Fecha: 2013-08-06 11:33
+
+Una de las funcionalidades de las herramientas de Urbanismo en Red es que, a través de una plataforma de migración, permiten la integración de los principales datos urbanísticos con la plataforma del Sistema de Información Urbana desarrollada por el Ministerio de Fomento.
+
+Gracias a esta integración, el SIU actualiza los principales datos desde el último refundido que se haya realizado y configurado en cada consola.
+
+Puedes conocer más sobre el SIU, así como acceder al visor y a los datos disponibles desde la página Web del Ministerio de Fomento, o a través del siguiente enlace:
+
+http://www.fomento.gob.es/MFOM/LANG_CASTELLANO/DIRECCIONES_GENERALES/ARQ_VIVIENDA/SUELO_Y_POLITICAS/SIU/
+
+### Sobre la importancia de la participación en UeR
+
+Añadido por: José Estévez
+Fecha: 2013-08-06 11:33
+
+En la nueva publicación del Blog de la Comunidad hacemos de nuevo hincapié en la importancia de la colaboración entre todos los agentes participantes del Programa para el sostenimiento y mejora del mismo.
+
+Podéis acceder al “post” a través del siguiente enlace:
+
+http://blogs.forja.cenatic.es/urbanismo/?p=91
+
+### UeR dentro de datos.gob.es
+
+Añadido por: José Estévez
+Fecha: 2013-08-28 10:26
+
+datos.gob.es es el portal de carácter nacional que organiza y gestiona los recursos prácticos, informativos y divulgativos de utilidad para profesionales, empresas, gestores institucionales y ciudadanos interesados en general. 
+
+El objetivo es dotar a estos agentes de la información del sector público que haga posible el desarrollo de productos y servicios de alto valor social y económico, la modernización de las administraciones, la creación de plataformas de transparencia, colaboración y participación, y sobre todo el lanzamiento de nuevos modelos de negocio.
+
+Dentro de los datos incluidos en el catálogo de recursos está el Programa Urbanismo en Red, con el listado de los municipios adheridos al programa. Puedes acceder directamente a la información a través del siguiente enlace:
+
+http://datos.gob.es/datos/?q=content/municipios-adheridos-al-programa-urbanismo-en-red
+
+### Municipios con UeR (IV) - Diputación de Almería
+
+Añadido por: José Estévez
+Fecha: 2013-08-28 10:26
+
+La Diputación de Almería es otra de las entidades supramunicipales que participa de forma activa en el programa Urbanismo en Red.
+
+Durante los trabajos realizados hasta el momento se han sistematizado los instrumentos urbanísticos vigentes de 3 municipios, Huércal-Overa, Roquetas de Mar y Los Gallardos. 
+
+Para acceder a sus visores, puedes entrar a través del siguiente enlace:
+
+http://www.dipalme.org/Servicios/Informacion/Informacion.nsf/referencia/Diputacion+Provincial+de+Almeria+RPC+RPC-IF-URBANISMOENRED
+
+### Hacia un modelo de Investigación en Red
+
+Añadido por: José Estévez
+Fecha: 2013-08-28 10:26
+
+Esta semana enlazamos una publicación antigua, pero que recoge perfectamente la intención de la Comunidad de Usuarios de Urbanismo en Red, de crear un punto de unión y comunicación entre los agentes participantes. Esto se resume muy acertadamente en el último párrafo de la publicación:
+
+“Cuando un proyecto se enmarca dentro de una red, aunque tenga que tener un inicio y un final, siempre puede contar con un proceso continuo, garantizado por la posibilidad de conectar en cualquier momento con las personas que lo protagonizan.”
+
+Podéis acceder a la publicación a través del siguiente enlace:
+http://www.laciudadviva.org/blogs/?p=2734
