@@ -38,6 +38,7 @@ En esta sección se recopila el histórico de las Noticias de la comunidad Urban
 # Encuestas Urbanismo en Red
 
 [Sobre la versión 2.0 de las herramientas de UeR](https://github.com/jormaral/urbanismo/releases/download/Encuestas/Forja.de.CENATIC_.Urbanismo.en.Red_.Survey.Results.html)
-**Sobre las aplicaciones de Software libre**
+
+[Sobre las aplicaciones de Software Libre](https://github.com/jormaral/urbanismo/releases/download/Encuestas/Forja.de.CENATIC_.Urbanismo.en.Red_.Survey.Results_1.html)
 
 **Sobre el Programa Urbanismo en Red**
